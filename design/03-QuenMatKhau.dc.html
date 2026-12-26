@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Quên mật khẩu</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0}
+a{color:#482E20}a:hover{color:#000000}
+input::placeholder{color:rgba(0,0,0,0.6);opacity:1}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #482E20;outline-offset:2px}
+@keyframes quay{to{transform:rotate(360deg)}}
+@keyframes nhip{50%{opacity:.45}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; background: #F7F0E6; color: #000000; font-family: 'Be Vietnam Pro', 'Segoe UI', system-ui, sans-serif; font-size: 14px; line-height: 1.45; display: flex; flex-direction: column"><header style="padding: 48px 20px 0"><a href="02-DangNhap.dc.html" aria-label="Quay lại" style="font-family: 'Be Vietnam Pro', 'Segoe UI', system-ui, sans-serif; width: 44px; height: 44px; border-radius: 12px; border: none; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; flex-shrink: 0; position: relative; text-decoration: none; margin-left: -10px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#482E20" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; display: block"><path d="M15 18l-6-6 6-6"></path></svg></a></header><main style="flex: 1; padding: 12px 20px 32px; display: flex; flex-direction: column"><sc-if value="{{ form }}" hint-placeholder-val="{{ true }}"><h1 style="margin: 0; font-size: 24px; line-height: 32px; font-weight: 700">Quên mật khẩu</h1><p style="margin: 8px 0 24px; font-size: 15px; line-height: 23px; color: rgba(0,0,0,0.66); text-wrap: pretty">Nhập tài khoản hoặc mã nhân viên. Bộ phận quản lý sẽ cấp lại mật khẩu cho bạn.</p><div style="display: flex; flex-direction: column; gap: 6px"><label for="tk" style="font-size: 14px; font-weight: 500">Tài khoản hoặc mã nhân viên</label><div style="display: flex; align-items: center; gap: 10px; background: #FFFFFF; border-radius: 12px; padding: 0 14px 0 14px; border: {{ errBorder }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#482E20" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; display: block"><path d="M8 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M4 21a8 8 0 0 1 16 0"></path></svg><input id="tk" type="text" value="{{ acc }}" onChange="{{ setAcc }}" placeholder="Nhập tài khoản hoặc mã nhân viên" autocomplete="off" style="font-family: 'Be Vietnam Pro', 'Segoe UI', system-ui, sans-serif; flex: 1; min-width: 0; height: 46px; border: none; outline: none; background: transparent; font-size: 16px; color: #000000; padding: 0"></div><sc-if value="{{ err }}" hint-placeholder-val="{{ false }}"><div style="display: flex; gap: 6px; align-items: center; font-size: 13px; font-weight: 500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#482E20" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; display: block"><path d="M10.300 3.900L1.800 18a2 2 0 0 0 1.700 3h17a2 2 0 0 0 1.700-3L13.700 3.900a2 2 0 0 0-3.400 0zM12 9v4M12 17h.01"></path></svg>{{ err }}</div></sc-if></div><button type="button" onClick="{{ send }}" style="font-family: 'Be Vietnam Pro', 'Segoe UI', system-ui, sans-serif; box-sizing: border-box; min-height: 48px; border-radius: 12px; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 0 16px; cursor: pointer; text-decoration: none; width: 100%; background: #482E20; color: #FFFFFF; border: 1px solid #482E20; margin-top: 20px">Gửi yêu cầu</button></sc-if><sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}"><div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding-bottom: 60px"><div style="width: 72px; height: 72px; border-radius: 50%; background: #482E20; display: flex; align-items: center; justify-content: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; display: block"><path d="M20 6L9 17l-5-5"></path></svg></div><h1 style="margin: 8px 0 0; font-size: 22px; font-weight: 700">Đã gửi yêu cầu</h1><p style="margin: 0; font-size: 15px; line-height: 23px; max-width: 300px">Bộ phận quản lý sẽ liên hệ với bạn để cấp lại mật khẩu.</p></div><a href="02-DangNhap.dc.html" style="font-family: 'Be Vietnam Pro', 'Segoe UI', system-ui, sans-serif; box-sizing: border-box; min-height: 48px; border-radius: 12px; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 0 16px; cursor: pointer; text-decoration: none; width: 100%; background: #482E20; color: #FFFFFF; border: 1px solid #482E20">Quay lại đăng nhập</a></sc-if></main></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  state = { acc: 'NV001', tried: false, sent: false, ...({}) };
+  renderVals() {
+    const s = this.state, err = s.tried && !s.acc.trim() ? 'Vui lòng nhập tài khoản hoặc mã nhân viên' : '';
+    return { acc: s.acc, err, errBorder: err ? '2px solid #482E20' : '1px solid rgba(72,46,32,0.16)', form: !s.sent, sent: s.sent,
+      setAcc: (e) => this.setState({ acc: e.target.value }), send: () => this.setState({ tried: true, sent: !!s.acc.trim() }) };
+  }
+}
+</script>
+</body>
+</html>

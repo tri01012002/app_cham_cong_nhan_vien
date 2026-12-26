@@ -1,0 +1,861 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-26T11:20:00Z"
+ },
+ "title": "Danama Staff - Ứng dụng chấm công",
+ "launch": {
+  "view": "canvas",
+  "page": "man-hinh"
+ },
+ "pages": [
+  {
+   "id": "man-hinh",
+   "name": "30 màn hình"
+  },
+  {
+   "id": "trang-thai",
+   "name": "Trạng thái"
+  },
+  {
+   "id": "design-system",
+   "name": "Design System"
+  },
+  {
+   "id": "ban-giao",
+   "name": "Bàn giao"
+  }
+ ],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "01 · Splash Screen",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "02-DangNhap.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "02 · Đăng nhập",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "03-QuenMatKhau.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "03 · Quên mật khẩu",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "29-MatKetNoi.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "29 · Mất kết nối",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "30-HetPhien.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "30 · Phiên đăng nhập hết hạn",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "04-TrangChuChuaWifi.dc.html": {
+   "x": 0,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "04 · Trang chủ, chưa kết nối Wi-Fi",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "05-TrangChuChuaCheckin.dc.html": {
+   "x": 470,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "05 · Trang chủ, chưa Check-in",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "06-TrangChuDaCheckin.dc.html": {
+   "x": 940,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "06 · Trang chủ, đã Check-in",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "07-TrangChuNghiTrua.dc.html": {
+   "x": 1410,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "07 · Trang chủ, đang nghỉ trưa",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "08-TrangChuDaCheckout.dc.html": {
+   "x": 1880,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "08 · Trang chủ, đã Check-out",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "09-PopupCheckin.dc.html": {
+   "x": 0,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "09 · Popup Check-in thành công",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "10-PopupDiTre.dc.html": {
+   "x": 470,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "10 · Popup Check-in đi trễ",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "11-PopupVeSom.dc.html": {
+   "x": 940,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "11 · Popup xác nhận Check-out sớm",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "12-PopupCheckout.dc.html": {
+   "x": 1410,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "12 · Popup Check-out thành công",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "13-PopupThatBai.dc.html": {
+   "x": 1880,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "13 · Popup chấm công thất bại",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "14-BangCong.dc.html": {
+   "x": 0,
+   "y": 3852,
+   "w": 390,
+   "h": 844,
+   "title": "14 · Bảng chấm công",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "15-BoLoc.dc.html": {
+   "x": 470,
+   "y": 3852,
+   "w": 390,
+   "h": 844,
+   "title": "15 · Bộ lọc bảng chấm công",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "16-ChiTietNgayCong.dc.html": {
+   "x": 940,
+   "y": 3852,
+   "w": 390,
+   "h": 844,
+   "title": "16 · Chi tiết ngày công",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "17-ThuNhap.dc.html": {
+   "x": 1410,
+   "y": 3852,
+   "w": 390,
+   "h": 844,
+   "title": "17 · Thu nhập cá nhân",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "18-HoaHong.dc.html": {
+   "x": 1880,
+   "y": 3852,
+   "w": 390,
+   "h": 844,
+   "title": "18 · Chi tiết hoa hồng",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "19-TinNhan.dc.html": {
+   "x": 0,
+   "y": 5136,
+   "w": 390,
+   "h": 844,
+   "title": "19 · Danh sách tin nhắn",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "20-Chat.dc.html": {
+   "x": 470,
+   "y": 5136,
+   "w": 390,
+   "h": 844,
+   "title": "20 · Chi tiết cuộc trò chuyện",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "21-LichThang.dc.html": {
+   "x": 940,
+   "y": 5136,
+   "w": 390,
+   "h": 844,
+   "title": "21 · Lịch hẹn theo tháng",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "22-LichTuan.dc.html": {
+   "x": 1410,
+   "y": 5136,
+   "w": 390,
+   "h": 844,
+   "title": "22 · Lịch hẹn theo tuần",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "23-LichNgay.dc.html": {
+   "x": 1880,
+   "y": 5136,
+   "w": 390,
+   "h": 844,
+   "title": "23 · Lịch hẹn theo ngày",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "24-ChiTietLichHen.dc.html": {
+   "x": 2350,
+   "y": 5136,
+   "w": 390,
+   "h": 844,
+   "title": "24 · Chi tiết lịch hẹn",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "25-CaNhan.dc.html": {
+   "x": 0,
+   "y": 6420,
+   "w": 390,
+   "h": 844,
+   "title": "25 · Trang cá nhân",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "26-ThongBao.dc.html": {
+   "x": 470,
+   "y": 6420,
+   "w": 390,
+   "h": 844,
+   "title": "26 · Trung tâm thông báo",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "27-CaiDatThongBao.dc.html": {
+   "x": 940,
+   "y": 6420,
+   "w": 390,
+   "h": 844,
+   "title": "27 · Cài đặt âm thanh và rung",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "28-PopupDangXuat.dc.html": {
+   "x": 1410,
+   "y": 6420,
+   "w": 390,
+   "h": 844,
+   "title": "28 · Popup xác nhận đăng xuất",
+   "page": "man-hinh",
+   "is_interactive": true
+  },
+  "S01-ThieuTaiKhoan.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Chưa nhập tài khoản",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S02-ThieuMatKhau.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Chưa nhập mật khẩu",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S03-SaiMatKhau.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Sai tài khoản hoặc mật khẩu",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S04-TaiKhoanBiKhoa.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Tài khoản bị khóa",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S05-DangDangNhap.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Đang đăng nhập",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S06-DangNhapThanhCong.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Đăng nhập thành công",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S07-DangNhapMatMang.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Đăng nhập khi mất Internet",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S08-DangTai.dc.html": {
+   "x": 0,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "Trang chủ đang tải",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S09-DangXacThucWifi.dc.html": {
+   "x": 470,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "Đang xác thực Wi-Fi",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S10-Dung4G.dc.html": {
+   "x": 940,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "Đang dùng 4G/5G",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S11-PopupWifi.dc.html": {
+   "x": 1410,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "Popup Wi-Fi không hợp lệ",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S12-DangGui.dc.html": {
+   "x": 1880,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "Đang gửi chấm công",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S13-TrangChuOffline.dc.html": {
+   "x": 2350,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "Trang chủ mất Internet",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S14-VeSomThanhCong.dc.html": {
+   "x": 2820,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "Check-out sớm đã ghi nhận",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S15-QuenCheckout.dc.html": {
+   "x": 3290,
+   "y": 1284,
+   "w": 390,
+   "h": 844,
+   "title": "Quên Check-out",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S16-BangCongTai.dc.html": {
+   "x": 0,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "Bảng công đang tải",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S17-BangCongTrong.dc.html": {
+   "x": 470,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "Không có dữ liệu bảng công",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S18-LuongTrong.dc.html": {
+   "x": 940,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "Không có dữ liệu lương",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S19-HoaHongTrong.dc.html": {
+   "x": 1410,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "Không có hoa hồng",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S20-LichTrong.dc.html": {
+   "x": 1880,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "Không có lịch hẹn",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S21-TinNhanTrong.dc.html": {
+   "x": 2350,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "Không có tin nhắn",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S22-ThongBaoTrong.dc.html": {
+   "x": 2820,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "Không có thông báo",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S23-LoiMayChu.dc.html": {
+   "x": 3290,
+   "y": 2568,
+   "w": 390,
+   "h": 844,
+   "title": "Lỗi máy chủ",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S24-ChuaCapQuyen.dc.html": {
+   "x": 0,
+   "y": 3852,
+   "w": 390,
+   "h": 844,
+   "title": "Chưa cấp quyền thông báo",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S25-TinNhanLoi.dc.html": {
+   "x": 470,
+   "y": 3852,
+   "w": 390,
+   "h": 844,
+   "title": "Tin nhắn gửi thất bại",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S26-NgayThieuCheckout.dc.html": {
+   "x": 940,
+   "y": 3852,
+   "w": 390,
+   "h": 844,
+   "title": "Ngày thiếu Check-out",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S27-NgayVeSom.dc.html": {
+   "x": 1410,
+   "y": 3852,
+   "w": 390,
+   "h": 844,
+   "title": "Ngày về sớm",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S28-TrangChuDayDu.dc.html": {
+   "x": 0,
+   "y": 5136,
+   "w": 390,
+   "h": 922,
+   "title": "Trang chủ, toàn bộ nội dung",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S29-CaNhanDayDu.dc.html": {
+   "x": 470,
+   "y": 5136,
+   "w": 390,
+   "h": 1012,
+   "title": "Cá nhân, toàn bộ nội dung",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S30-CaiDatDayDu.dc.html": {
+   "x": 940,
+   "y": 5136,
+   "w": 390,
+   "h": 1245,
+   "title": "Cài đặt thông báo, toàn bộ nội dung",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S31-MayNho.dc.html": {
+   "x": 1410,
+   "y": 5136,
+   "w": 360,
+   "h": 740,
+   "title": "Trang chủ trên máy 360 x 740",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "S32-MayLon.dc.html": {
+   "x": 1850,
+   "y": 5136,
+   "w": 430,
+   "h": 932,
+   "title": "Trang chủ trên máy 430 x 932",
+   "page": "trang-thai",
+   "is_interactive": true
+  },
+  "DS1-MauSac.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 880,
+   "h": 969,
+   "title": "Màu sắc",
+   "page": "design-system"
+  },
+  "DS2-KieuChu.dc.html": {
+   "x": 960,
+   "y": 0,
+   "w": 880,
+   "h": 1076,
+   "title": "Kiểu chữ",
+   "page": "design-system"
+  },
+  "DS3-KhoangCach.dc.html": {
+   "x": 1920,
+   "y": 0,
+   "w": 880,
+   "h": 1091,
+   "title": "Khoảng cách",
+   "page": "design-system"
+  },
+  "DS4-Icon.dc.html": {
+   "x": 0,
+   "y": 1211,
+   "w": 880,
+   "h": 825,
+   "title": "Bộ icon",
+   "page": "design-system"
+  },
+  "DS5-Button.dc.html": {
+   "x": 960,
+   "y": 1211,
+   "w": 880,
+   "h": 734,
+   "title": "Button",
+   "page": "design-system"
+  },
+  "DS6-Input.dc.html": {
+   "x": 1920,
+   "y": 1211,
+   "w": 880,
+   "h": 707,
+   "title": "Input",
+   "page": "design-system"
+  },
+  "DS7-Card.dc.html": {
+   "x": 0,
+   "y": 2156,
+   "w": 880,
+   "h": 585,
+   "title": "Card",
+   "page": "design-system"
+  },
+  "DS8-Modal.dc.html": {
+   "x": 960,
+   "y": 2156,
+   "w": 1200,
+   "h": 1171,
+   "title": "Modal",
+   "page": "design-system"
+  },
+  "DS9-DieuKhien.dc.html": {
+   "x": 2240,
+   "y": 2156,
+   "w": 880,
+   "h": 738,
+   "title": "Điều khiển và trạng thái",
+   "page": "design-system"
+  },
+  "BottomNav.dc.html": {
+   "x": 0,
+   "y": 3687,
+   "w": 390,
+   "h": 80,
+   "title": "BottomNav, component gốc",
+   "page": "design-system",
+   "is_interactive": true
+  },
+  "BG2-QuyTac.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 880,
+   "h": 1159,
+   "title": "Quy tắc chấm công",
+   "page": "ban-giao"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "02-DangNhap.dc.html",
+  "03-QuenMatKhau.dc.html",
+  "29-MatKetNoi.dc.html",
+  "30-HetPhien.dc.html",
+  "04-TrangChuChuaWifi.dc.html",
+  "05-TrangChuChuaCheckin.dc.html",
+  "06-TrangChuDaCheckin.dc.html",
+  "07-TrangChuNghiTrua.dc.html",
+  "08-TrangChuDaCheckout.dc.html",
+  "09-PopupCheckin.dc.html",
+  "10-PopupDiTre.dc.html",
+  "11-PopupVeSom.dc.html",
+  "12-PopupCheckout.dc.html",
+  "13-PopupThatBai.dc.html",
+  "14-BangCong.dc.html",
+  "15-BoLoc.dc.html",
+  "16-ChiTietNgayCong.dc.html",
+  "17-ThuNhap.dc.html",
+  "18-HoaHong.dc.html",
+  "19-TinNhan.dc.html",
+  "20-Chat.dc.html",
+  "21-LichThang.dc.html",
+  "22-LichTuan.dc.html",
+  "23-LichNgay.dc.html",
+  "24-ChiTietLichHen.dc.html",
+  "25-CaNhan.dc.html",
+  "26-ThongBao.dc.html",
+  "27-CaiDatThongBao.dc.html",
+  "28-PopupDangXuat.dc.html",
+  "S01-ThieuTaiKhoan.dc.html",
+  "S02-ThieuMatKhau.dc.html",
+  "S03-SaiMatKhau.dc.html",
+  "S04-TaiKhoanBiKhoa.dc.html",
+  "S05-DangDangNhap.dc.html",
+  "S06-DangNhapThanhCong.dc.html",
+  "S07-DangNhapMatMang.dc.html",
+  "S08-DangTai.dc.html",
+  "S09-DangXacThucWifi.dc.html",
+  "S10-Dung4G.dc.html",
+  "S11-PopupWifi.dc.html",
+  "S12-DangGui.dc.html",
+  "S13-TrangChuOffline.dc.html",
+  "S14-VeSomThanhCong.dc.html",
+  "S15-QuenCheckout.dc.html",
+  "S16-BangCongTai.dc.html",
+  "S17-BangCongTrong.dc.html",
+  "S18-LuongTrong.dc.html",
+  "S19-HoaHongTrong.dc.html",
+  "S20-LichTrong.dc.html",
+  "S21-TinNhanTrong.dc.html",
+  "S22-ThongBaoTrong.dc.html",
+  "S23-LoiMayChu.dc.html",
+  "S24-ChuaCapQuyen.dc.html",
+  "S25-TinNhanLoi.dc.html",
+  "S26-NgayThieuCheckout.dc.html",
+  "S27-NgayVeSom.dc.html",
+  "S28-TrangChuDayDu.dc.html",
+  "S29-CaNhanDayDu.dc.html",
+  "S30-CaiDatDayDu.dc.html",
+  "S31-MayNho.dc.html",
+  "S32-MayLon.dc.html",
+  "DS1-MauSac.dc.html",
+  "DS2-KieuChu.dc.html",
+  "DS3-KhoangCach.dc.html",
+  "DS4-Icon.dc.html",
+  "DS5-Button.dc.html",
+  "DS6-Input.dc.html",
+  "DS7-Card.dc.html",
+  "DS8-Modal.dc.html",
+  "DS9-DieuKhien.dc.html",
+  "BottomNav.dc.html",
+  "BG2-QuyTac.dc.html"
+ ],
+ "notes": {
+  "t0": {
+   "x": 0,
+   "y": -260,
+   "text": "Khởi động và đăng nhập",
+   "kind": "title1",
+   "maxW": 2350,
+   "page": "man-hinh"
+  },
+  "t1": {
+   "x": 0,
+   "y": 1024,
+   "text": "Trang chủ và chấm công",
+   "kind": "title1",
+   "maxW": 2350,
+   "page": "man-hinh"
+  },
+  "t2": {
+   "x": 0,
+   "y": 2308,
+   "text": "Popup chấm công",
+   "kind": "title1",
+   "maxW": 2350,
+   "page": "man-hinh"
+  },
+  "t3": {
+   "x": 0,
+   "y": 3592,
+   "text": "Bảng công và thu nhập",
+   "kind": "title1",
+   "maxW": 2350,
+   "page": "man-hinh"
+  },
+  "t4": {
+   "x": 0,
+   "y": 4876,
+   "text": "Tin nhắn và lịch hẹn",
+   "kind": "title1",
+   "maxW": 2820,
+   "page": "man-hinh"
+  },
+  "t5": {
+   "x": 0,
+   "y": 6160,
+   "text": "Cá nhân và thông báo",
+   "kind": "title1",
+   "maxW": 1880,
+   "page": "man-hinh"
+  },
+  "t6": {
+   "x": 0,
+   "y": -260,
+   "text": "Trạng thái đăng nhập",
+   "kind": "title1",
+   "maxW": 3290,
+   "page": "trang-thai"
+  },
+  "t7": {
+   "x": 0,
+   "y": 1024,
+   "text": "Trạng thái chấm công",
+   "kind": "title1",
+   "maxW": 3760,
+   "page": "trang-thai"
+  },
+  "t8": {
+   "x": 0,
+   "y": 2308,
+   "text": "Không có dữ liệu, đang tải và lỗi",
+   "kind": "title1",
+   "maxW": 3760,
+   "page": "trang-thai"
+  },
+  "t9": {
+   "x": 0,
+   "y": 3592,
+   "text": "Quyền, tin nhắn lỗi và ngày công",
+   "kind": "title1",
+   "maxW": 1880,
+   "page": "trang-thai"
+  },
+  "t10": {
+   "x": 0,
+   "y": 4876,
+   "text": "Toàn bộ nội dung cuộn và kích thước máy khác",
+   "kind": "title1",
+   "maxW": 2350,
+   "page": "trang-thai"
+  },
+  "dsA": {
+   "x": 0,
+   "y": -260,
+   "text": "Nền tảng và component",
+   "kind": "title1",
+   "maxW": 2800,
+   "page": "design-system"
+  },
+  "dsB": {
+   "x": 0,
+   "y": 3427,
+   "text": "Component dùng chung cho mọi màn hình",
+   "kind": "title1",
+   "maxW": 2200,
+   "page": "design-system"
+  }
+ },
+ "designSystems": []
+}

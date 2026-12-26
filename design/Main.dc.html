@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Splash Screen</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0}
+a{color:#482E20}a:hover{color:#000000}
+input::placeholder{color:rgba(0,0,0,0.6);opacity:1}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #482E20;outline-offset:2px}
+@keyframes quay{to{transform:rotate(360deg)}}
+@keyframes nhip{50%{opacity:.45}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; background: #F7F0E6; color: #000000; font-family: 'Be Vietnam Pro', 'Segoe UI', system-ui, sans-serif; font-size: 14px; line-height: 1.45; display: flex; flex-direction: column"><a href="02-DangNhap.dc.html" aria-label="Mở ứng dụng Danama Staff" style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; color: #000000; padding: 48px 20px; box-sizing: border-box"><span style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px"><img src="/_blob/a46b845538fd52c8cf61092189788410" alt="Danama" style="width: 232px; height: auto; display: block"><span style="font-size: 24px; line-height: 32px; font-weight: 700; margin-top: 20px">Danama Staff</span><span style="font-size: 15px; color: rgba(0,0,0,0.66)">Ứng dụng dành cho nhân viên</span></span><span role="status" aria-label="Đang tải" style="width: 28px; height: 28px; box-sizing: border-box; border-radius: 50%; border: 2.5px solid rgba(72,46,32,0.18); border-top-color: #482E20; animation: quay 1s linear infinite; margin-bottom: 40px"></span></a></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
